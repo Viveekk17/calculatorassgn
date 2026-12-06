@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple calculator made with HTML, CSS and JavaScript">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Calculator</h1>
+    <p>Use the buttons or your keyboard</p>
+  </header>
+
+  <main class="wrapper">
+
+    <form id="calculator" class="calculator" autocomplete="off">
+      <div class="screen">
+        <input type="text" id="expression" class="expression" readonly tabindex="-1" aria-label="Expression">
+        <input type="text" id="display" class="display" value="0" readonly aria-label="Result">
+        <p id="message" class="message" aria-live="polite"></p>
+      </div>
+
+      <div class="keys" id="keys">
+        <button type="button" class="key func" data-action="all-clear" title="All Clear (Esc)">AC</button>
+        <button type="button" class="key func" data-action="clear" title="Clear entry (Delete)">C</button>
+        <button type="button" class="key func" data-action="percent" title="Percent (%)">%</button>
+        <button type="button" class="key op" data-op="/" title="Divide (/)">&divide;</button>
+
+        <button type="button" class="key" data-num="7">7</button>
+        <button type="button" class="key" data-num="8">8</button>
+        <button type="button" class="key" data-num="9">9</button>
+        <button type="button" class="key op" data-op="*" title="Multiply (*)">&times;</button>
+
+        <button type="button" class="key" data-num="4">4</button>
+        <button type="button" class="key" data-num="5">5</button>
+        <button type="button" class="key" data-num="6">6</button>
+        <button type="button" class="key op" data-op="-" title="Subtract (-)">&minus;</button>
+
+        <button type="button" class="key" data-num="1">1</button>
+        <button type="button" class="key" data-num="2">2</button>
+        <button type="button" class="key" data-num="3">3</button>
+        <button type="button" class="key op" data-op="+" title="Add (+)">+</button>
+
+        <button type="button" class="key" data-action="backspace" title="Backspace">&#9003;</button>
+        <button type="button" class="key" data-num="0">0</button>
+        <button type="button" class="key" data-action="decimal" title="Decimal (.)">.</button>
+        <button type="submit" class="key equals" title="Equals (Enter)">=</button>
+      </div>
+    </form>
+
+    <section class="history">
+      <h2>History</h2>
+      <ul id="history-list">
+        <li class="empty">No calculations yet</li>
+      </ul>
+      <button type="button" id="clear-history" class="link-btn">Clear history</button>
+    </section>
+
+  </main>
+
+  <footer>Made with HTML5, CSS3 and JavaScript</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
